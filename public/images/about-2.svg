@@ -1,0 +1,15 @@
+<svg width="900" height="1100" viewBox="0 0 900 1100" fill="none" xmlns="http://www.w3.org/2000/svg">
+  <defs>
+    <linearGradient id="g3" x1="1" y1="0" x2="0" y2="1">
+      <stop offset="0%" stop-color="#0f1217" />
+      <stop offset="55%" stop-color="#1b1511" />
+      <stop offset="100%" stop-color="#3a2718" />
+    </linearGradient>
+  </defs>
+  <rect width="900" height="1100" fill="url(#g3)" />
+  <circle cx="700" cy="320" r="220" fill="#e0b66a" fill-opacity="0.18" />
+  <rect x="90" y="180" width="720" height="760" rx="40" fill="#0b0b10" fill-opacity="0.35" />
+  <text x="140" y="290" fill="#f7f3ec" font-size="34" font-family="Arial, sans-serif" font-weight="600">
+    Prayer Room
+  </text>
+</svg>
